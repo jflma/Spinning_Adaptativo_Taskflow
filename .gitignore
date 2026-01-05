@@ -1,0 +1,23 @@
+# Ignorar todo por defecto
+*
+
+# No ignorar directorios (para poder entrar y buscar archivos permitidos)
+!*/
+
+# --- Archivos y carpetas Permitidos ---
+
+# Carpeta principal de la librería
+!taskflow/
+!taskflow/**
+
+# Benchmarks
+!benchmarks/
+!benchmarks/**
+
+# Ejemplos fuente
+!saxpy.cu
+!simple.cpp
+
+# Documentación del repo
+!README.md
+!.gitignore
